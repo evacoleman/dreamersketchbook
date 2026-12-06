@@ -1,5 +1,5 @@
 * {
-    background-color: #DBDEFA;
+    background-color:#ccaeb8;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -69,10 +69,21 @@ footer{
 
 p {
     padding: 1%;
+    margin-left: 2%;
+    margin-right: 2%;
+    margin-bottom: 3%;
+    border: 1px dotted #4B3B40;
+    border-radius: 10px;
+    background-color: rgba(137, 108, 117, 0.5);
 }
 
 #gif{
     background-color: #FEFEFE;
+}
+
+em {
+    font-size: 20px;
+    background-color: rgba(137, 108, 117, 0.5);
 }
 
 @keyframes bounce {
